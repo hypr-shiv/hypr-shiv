@@ -1,7 +1,7 @@
 # Shivam Yadav
 ### Computer Engineering @ University of Mumbai | Aspiring AI/ML Engineer
 
-I am a highly motivated Second Year Computer Engineering student focused on building a strong academic foundation in core computer science principles with a specialization in **Artificial Intelligence** and **Data Analytics**.
+I am a highly motivated Third Year Computer Engineering student focused on building a strong academic foundation in core computer science principles with a specialization in **Artificial Intelligence** and **Data Analytics**.
 
 ---
 
